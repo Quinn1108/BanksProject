@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Account
+comment0.text=\n\ Write\ a\ description\ of\ class\ Account\ here.\n\ assume\ all\ inputs\ are\ non-negative\n\ @author\ Linda\ +\ Navaal\n\ @version\ 2025.10.22\n
+comment1.params=balance
+comment1.target=Account(double)
+comment1.text=\n\ Constructor\ for\ objects\ of\ class\ Account\n
+comment2.params=x
+comment2.target=void\ deposit(double)
+comment2.text=\n\ a\ method\ for\ depositing\ an\ amount\ to\ the\ account\n\ assume\ all\ inputs\ are\ non-negative\ int\n\ @param\ \ x\ \ deposit\ amount\n
+comment3.params=x
+comment3.target=void\ withdraw(double)
+comment3.text=\n\ a\ method\ for\ withdrawing\ an\ amount\ from\ the\ account\n\ assume\ all\ inputs\ are\ non-negative\ int\n\ @param\ \ x\ \ withdraw\ amount\n
+comment4.params=
+comment4.target=int\ getAccount()
+comment4.text=\n\ getter\ for\ account\ number\n
+comment5.params=
+comment5.target=double\ getBalance()
+comment5.text=\n\ getter\ for\ balance\n
+comment6.params=
+comment6.target=java.lang.String\ toString()
+comment6.text=\n\ a\ method\ to\ be\ used\ for\ printing\ the\ account.\n\ \n
+numComments=7

@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Bank
+comment0.text=\n\ \ maintains\ a\ collection\ of\ accounts.\ It\ should\ be\ able\ to\ add\ directly\ an\ account\ to\ its\ collection,\ \n\ \ look\ for\ an\ account\ given\ its\ unique\ account\ number,\ print\ all\ accounts,\ and\ calculate\ all\ available\ funds\ \n\ \ (total\ of\ funds\ across\ all\ checking\ and\ saving\ accounts\ in\ the\ bank.)\n\ \ assume\ all\ inputs\ are\ non-negative\n\n\ @author\ Linda\ +\ Navaal\n\ @version\ 2025.10.16\n
+comment1.params=
+comment1.target=Bank()
+comment1.text=\n\ Constructor\ for\ objects\ of\ class\ Bank\n
+comment2.params=a
+comment2.target=void\ addAccount(Account)
+comment2.text=\n\ adding\ account\n\ @param\ a\ the\ account\ adding\n
+comment3.params=x
+comment3.target=java.lang.String\ findAcc(int)
+comment3.text=\n\ look\ for\ an\ account\ given\ its\ unique\ account\ number\n\ \n\ @param\ \ x\ \ account\ number\n
+comment4.params=
+comment4.target=double\ getFund()
+comment4.text=\n\ getter\ for\ funds\n
+comment5.params=
+comment5.target=java.lang.String\ toString()
+comment5.text=\n\ a\ method\ to\ be\ used\ for\ printing\ the\ account.\n\ \n
+numComments=6

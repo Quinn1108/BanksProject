@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=SavingsAccount
+comment0.text=\n\ Functions\ as\ a\ Savings\ Account.\ Earns\ interest,\ no\ overdraft\ fee\n\ assume\ all\ inputs\ are\ non-negative\n\ @author\ Navaal\ +\ Linda\n\ @version\ 10/19/25\n
+comment1.params=balance
+comment1.target=SavingsAccount(double)
+comment2.params=amount
+comment2.target=void\ withdraw(double)
+comment2.text=\n\ Withdraw\ method\:\ must\ deny\ withdrawal\ if\ amount\ is\ more\ than\ balance\n\ @param\ amount\ the\ amount\ withdrawing\n
+comment3.params=
+comment3.target=void\ applyInterest()
+comment3.text=\n\ Applies\ monthly\ interest.\n
+comment4.params=
+comment4.target=java.lang.String\ toString()
+comment4.text=\n\ string\ representation\ for\ saving\ account\n
+numComments=5

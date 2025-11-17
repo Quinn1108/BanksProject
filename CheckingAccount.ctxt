@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=CheckingAccount
+comment0.text=\n\ Functions\ as\ a\ checking\ account,\ has\ a\ minimum\ balance\ and\ overdraft\ fee.\n\ assume\ all\ inputs\ are\ non-negative\n\n\ @author\ Navaal\ +\ Linda\n\ @version\ 10/19/25\n
+comment1.params=balance
+comment1.target=CheckingAccount(double)
+comment1.text=\n\ Constructor\n
+comment2.params=amount
+comment2.target=void\ withdraw(double)
+comment2.text=\n\ Withdraw\ method\:denies\ if\ withdrawal\ >\ balance\ +\ overdraft\ window\n\ If\ withdrawls\ causes\ balance\ to\ fall\ below\ minBalance,\ apply\ overdraft\ fee.\n\ @param\ amount\ the\ number\ taking\ out\n
+comment3.params=
+comment3.target=java.lang.String\ toString()
+comment3.text=\n\ string\ representation\ for\ checking\ account\n
+numComments=4

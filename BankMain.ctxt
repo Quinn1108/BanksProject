@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=BankMain
+comment0.text=\n\ Tester\ for\ Bank\ functionality.\n\n\ @author\ Navaal\ +\ Linda\n\ @version\ 10/19/25\n
+comment1.params=
+comment1.target=void\ regularTesting()
+comment1.text=\n\ a\ regular\ testing\ sets\n
+comment2.params=
+comment2.target=void\ firstException()
+comment2.text=\n\ testing\ for\ accounts\ out\ of\ bank\ capacity\n
+comment3.params=
+comment3.target=void\ secondException()
+comment3.text=\n\ testing\ for\ creating\ checking\ account\ with\ balance\ below\ minimum\n
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5
